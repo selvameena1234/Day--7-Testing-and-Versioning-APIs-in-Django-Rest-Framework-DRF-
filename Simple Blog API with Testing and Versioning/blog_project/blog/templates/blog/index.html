@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog API</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'blog/style.css' %}">
+</head>
+<body>
+    <h1>Simple Blog API</h1>
+    <p>This page is served using Django Templates.</p>
+
+    <h3>API Endpoints</h3>
+    <ul>
+        <li>GET /v1/blogposts/</li>
+        <li>POST /v1/blogposts/</li>
+        <li>PUT /v1/blogposts/&lt;id&gt;/</li>
+        <li>DELETE /v1/blogposts/&lt;id&gt;/</li>
+    </ul>
+</body>
+</html>
